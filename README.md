@@ -1,5 +1,5 @@
 # EXPERIMENT--01-ALP-FOR-8086
-### Name : SANTHOSHKUMAR.P
+### Name :SANTHOSHKUMAR.P
 ### Roll no : 212224040295
 ### Date of experiment : 25.11.2026
 
