@@ -217,12 +217,13 @@ HLT
 ![TT](https://github.com/user-attachments/assets/aedbc752-c356-43e2-a72b-b41a39247a6d)
 
 ## VALIDATION OF RESULT FOR LOGICAL OPERATIONS :
-<img width="1091" height="1600" alt="WhatsApp Image 2026-12-16 at 6 35 49 PM" src="https://github.com/user-attachments/assets/7b0d8f88-3f97-4a84-9a70-c977121d546b" />
+
+<img width="749" height="1280" alt="image" src="https://github.com/user-attachments/assets/775c7afd-2a26-49b0-bf1c-c20ea567f9d3" />
 
 
-<img width="1108" height="1600" alt="WhatsApp Image 2026-12-16 at 6 37 17 PM" src="https://github.com/user-attachments/assets/ea3f2f32-af67-46f3-a8e9-d5e0a15c69c2" />
+<img width="818" height="1280" alt="image" src="https://github.com/user-attachments/assets/734cd962-3039-4d9f-ace2-080c8d5a76fe" />
 
-<img width="1050" height="1600" alt="WhatsApp Image 2026-12-16 at 6 37 17 PM (1)" src="https://github.com/user-attachments/assets/57eef352-4219-458d-b9d2-54b443916183" />
+
 
 
 
